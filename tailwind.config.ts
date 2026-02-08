@@ -35,7 +35,7 @@ const config: Config = {
   			md: 'calc(var(--radius) - 2px)',
   			sm: 'calc(var(--radius) - 4px)'
   		},
-  		colors: {
+  			colors: {
   			tofulab: {
   				bg: '#1a1a1a',
   				green: '#5cb85c',
@@ -43,6 +43,11 @@ const config: Config = {
   				muted: '#9ca3af',
   				border: '#2d2d2d',
   				input: '#2d2d2d',
+  			},
+  			synthex: {
+  				accent: '#0EA5E9',
+  				'accent-hover': '#0284C7',
+  				border: '#262626',
   			},
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
