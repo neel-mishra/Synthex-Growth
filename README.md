@@ -31,6 +31,13 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. **Push to GitHub** (if not already):
+   ```bash
+   git push -u origin main
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+2. **Import on Vercel**: Go to [vercel.com/new](https://vercel.com/new), sign in, then **Import** the repo `neel-mishra/Synthex-Growth`. Leave default settings (Framework: Next.js, Root: `.`).
+
+3. **Deploy**: Click **Deploy**. Vercel will build and host the site (e.g. `synthex-growth.vercel.app`).
+
+Check out the [Next.js deployment docs](https://nextjs.org/docs/deployment) for more.
